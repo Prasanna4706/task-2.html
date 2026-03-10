@@ -1,0 +1,77 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background:#555;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.rooms{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:30px;
+}
+
+.room{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+text-align:center;
+width:200px;
+}
+
+.booking{
+background:white;
+padding:30px;
+margin:30px auto;
+width:350px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.booking input,
+.booking select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+width:100%;
+}
+
+button:hover{
+background:#218838;
+}
+
+footer{
+text-align:center;
+background:#333;
+color:white;
+padding:15px;
+}
